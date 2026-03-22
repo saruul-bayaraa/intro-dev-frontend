@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+#page-container {
+    align-items: center;
+}
+
+#formulaire {
+    border-top: 3px solid #E67A00; 
+    margin: 75px auto;
+    padding-left: 3.5%;
+    padding-right: 3.5%;
+    padding-bottom: 3.5%;
+    padding-top: 1.2%;
+    border-radius: 10px;
+    width: 50%;
+    background-color: #6b6b6bce;
+    text-align: center;
+    color: white;
+}
+
+#formulaire input{
+    display: block;
+    width: 50%;
+    margin: auto;
+}
+
+#formulaire label{
+    font-weight: bold;
+}
+
+input[type=text],
+input[type=password],
+input[type=submit] {
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+h1, p {
+    color: white;
+}
+
+.confirmation-message {
+    background-color: #dff0d8;
+    color: #3c763d;
+    border: 1px solid #3c763d;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#erreur {
+    color: white;
+}
+
+/* Media query pour les écrans de petite taille (par exemple, smartphones) */
+@media screen and (max-width: 566px) {
+
+    #formulaire {
+
+        width: 100%;
+
+    }    
+
+    h1{
+        font-size: 1.5rem;
+    }    
+}
+
+@media screen and (max-width: 246px) {
+
+    #formulaire input{
+        width: 100%;
+    }
+
+    h1{
+        font-size: 1rem;
+    }    
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Le Paddock</title>
+        <link rel="stylesheet" href="CSS/normalize.css">
+        <link rel="stylesheet" href="CSS/index.css">
+        <link rel="stylesheet" href="CSS/header_footer.css">
+        <script src="JS/index.js" defer></script>
+    </head>
+    <body>
+        <div id="page-container">
+            <header id="top-banner">
+                <h1 id="main-title">Le Paddock</h1>
+              
+            </header>
+            <nav id="menu">
+                <ul class="sous-menu">
+                    <li class="liNotFanzone"><a href='index.html'>Home</a></li>
+                    <li class="liNotFanzone"><a href='histoireF1.html'>Histoire de la F1</a></li>
+                    <li class="liNotFanzone"><a href='saison2024.html'>Saison 2024</a></li>
+                    <li id="fanzone"><a href='fanzone.html'>Fan zone</a></li>
+                    <li class="liNotFanzone"><a href='formulaire.html'>S'inscrire</a></li>
+                </ul>
+            </nav>   
+
+
+
+            <div id="main-content">
+                <article class="flex-container">
+                    <a href="histoireF1.html" class="link-main-content">
+                        
+                        <img alt="Sebastian Vettel célèbre son quatrième titre en Inde" src="img/sebastian_redbull.jpg" id="img-seb">
+                        
+                        <div class="item-pair">
+                            <header>
+                                <h2>HISTOIRE DE LA FORMULE 1</h2>
+                            </header>
+
+                            <p>
+                                Découvrez les moments clés, les figures emblématiques et les records qui ont façonné l'histoire de la Formule 1, 
+                                le sport automobile le plus prestigieux au monde. Plongez dans la genése de la F1, 
+                                depuis ses modestes débuts dans les années 1950 jusqu'à son son statut actuel d'arène mondiale de la vitesse et de l'innovation. 
+                                Explorez les exploits légendaires de pilotes tels que Juan Manuel Fangio, Ayrton Senna et Michael Schumacher,
+                                et revivez les courses mémorables qui ont captivé des millions de fans à travers les décennies.
+                                Préparez-vous à être ébloui par l'histoire riche et palpitante de la Formule 1, 
+                                où chaque virage révèle un nouveau chapitre d'adrénaline et de passion.
+                            </p> 
+                        </div>  
+                    </a>    
+                            
+                </article>
+
+                <article class="flex-container">
+                    <a href="saison2024.html" class="link-main-content">
+                        <img alt="Livré de 2024 de la Mclaren" src="img/mclaren_2024.jpg" id="img-mclaren-2">  
+
+                        <div class="item-impair">
+                            <header>
+                                <h2>SAISON 2024</h2>
+                            </header>
+
+                            <p>
+                                Explorez la saison 2024 de la Formule 1 et plongez au coeur de l'action avec la liste complète des écuries et des pilotes qui s'affrontent
+                                pour la gloire sur les circuits du monde entier. Suivez le calendrier complet de la saison pour ne manquer aucune course papitante,
+                                des circuits emblématiques comme Monza et Monaco aux nouveaux tracés défiant la vitesse et la technologie.
+                                Préparez-vous à vivre une saison pleine d'émotions dans la lutte pour le titre de champion du monde de Formule 1 2024.
+                            </p>
+                        </div>  
+                        <img alt="Livré de 2024 de la Mclaren" src="img/mclaren_2024.jpg" id="img-mclaren-1">  
+                    </a>
+                </article>        
+
+                <article id="fanzone-container">
+                    <div id="fanzone-main-content">
+                        <img alt="Interview" src="img/interview.jpg" id="img-interview">  
+                        <div id="text-fanzone">
+                            <header>
+                                <h2>FAN ZONE</h2>
+                            </header>
+
+                            <p>
+                                Découvrez la Fanzone : un espace exclusif pour les passionnés de Formule 1, 
+                                accessible uniquement aux utilisateurs connectés. 
+                                Ici, une chatbox dynamique vous permet de partager vos impressions en temps réel sur les courses, 
+                                discuter des performances et vivre ensemble chaque moment palpitant de la saison. 
+                                Rejoignez-nous pour une expérience interactive et immersive de la Formule 1.                            
+                            </p>
+                        </div>
+                        <div id="longinGroup">
+                            <form id="loginForm" action="/htbin/login.py" method="post">
+                                <h2>Connexion</h2>
+                                <div>
+                                    <label for="username">Nom d'utilisateur :</label>
+                                    <input type="text" id="username" name="username" required>
+                                </div>
+                                <div>
+                                    <label for="userpwd">Mot de passe :</label>
+                                    <input type="password" id="userpwd" name="userpwd" required>
+                                </div>
+                                <div>
+                                    <input type="submit" value="Se connecter">
+                                </div>
+                            </form>      
+                            <p id="response-message"></p>   
+                            <p id="erreur"></p> 
+                            <a id="buttonFanzone" href='fanzone.html'>Aller vers la Fanzone</a> 
+                        </div>                      
+                    </a>
+                </article>  
+            </div>    
+        </div>
+        <div>
+            <footer id="bottom-footer">
+                <p> Copyright © 2024 Pierre CARRIER, Saruul BAYARAA. Tous droits réservés. </p>
+            </footer>
+        </div>  
+    </body>
+</html>

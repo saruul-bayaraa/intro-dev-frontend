@@ -1,0 +1,297 @@
+
+#tableCalendar2024 {
+  color: black;
+  background-color: #FFFFFF;
+  width: 100%;
+  text-align: center;
+  border-collapse: collapse;
+}
+
+#tableCalendar2024 thead{
+
+  text-align: center;
+  color: #FFFFFF;
+  background-color: #E67A00;
+  font-weight: bold;
+  font-size: 1.5em;
+}
+
+#tableCalendar2024 th{
+  padding: 6px;
+}
+
+#tableCalendar2024 tr:nth-child(even) {
+  background: #ff880065;
+  border-width: 2px;
+  border-color: #E67A00;
+  border-style: solid;  
+}
+
+#tableCalendar2024 td{
+  font-size: 1.3em;
+  padding: 10px;
+
+}
+
+h2{
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.content{
+  border-top: 3px solid #E67A00;
+  border-radius: 10px;
+  padding-left: 3.5%;
+  padding-right: 3.5%;
+  padding-bottom: 3.5%;
+  padding-top: 1.2%;
+  background-color: rgba(125, 125, 125, 0.864); 
+
+  justify-content: center;
+  box-sizing: border-box;
+  width: 70%;
+  min-width: 600px;
+  max-width: 80em;
+  margin-top: 4%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 4%;
+
+}
+
+
+.boxEquipe{
+  width: 45%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#boxFlexEquipe{
+  width: 100%;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  letter-spacing: 2px;
+
+}
+
+.flag{
+  max-height: 15px;
+}
+
+.logo { 
+  max-width: 9rem;
+  margin: auto;
+  margin-right: 0;
+}
+
+.team {
+  margin-top: 50px;
+  width: 100%;
+  min-width: 275px;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  padding-left: 3.5%;
+  padding-right: 3.5%;
+  padding-bottom: 3.5%;
+  padding-top: 1.2%;  
+  background-color: rgba(77, 77, 77, 0.749); 
+  display: flex;
+  box-sizing: border-box;
+
+}
+
+.info{
+  width: 100%;
+}
+
+#redbull{
+  color:  #3671C6 ;
+  text-shadow: #001738 1px 1px, #001738 -1px 1px, #001738 -1px -1px, #001738 1px -1px;
+}
+
+#redbullSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #001738 11px, #3671C6 14px );
+}
+
+#mercedes{
+  color:  #27F4D2 ;
+  text-shadow: #003f34 1px 1px, #003f34 -1px 1px, #003f34 -1px -1px, #003f34 1px -1px;
+
+}
+
+#mercedesSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #003f34 11px, #27F4D2 14px );
+}
+
+#ferrari{
+  color:  #E8002D ;
+  text-shadow: #550011 1px 1px, #550011 -1px 1px, #550011 -1px -1px, #550011 1px -1px;
+
+}
+
+#ferrariSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #550011 11px, #E8002D 14px );
+}
+
+#mclaren{
+  color:  #FF8000 ;
+  text-shadow: #492400 1px 1px, #492400 -1px 1px, #492400 -1px -1px, #492400 1px -1px;
+
+}
+
+#mclarenSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #492400 11px, #FF8000 14px );
+}
+
+#aston{
+  color:  #229971 ;
+  text-shadow: #003c28 1px 1px, #003c28 -1px 1px, #003c28 -1px -1px, #003c28 1px -1px;
+
+}
+
+#astonSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #003c28 11px, #229971 14px );
+}
+
+#williams{
+  color:  #64C4FF ;
+  text-shadow: #003555 1px 1px, #003555 -1px 1px, #003555 -1px -1px, #003555 1px -1px;
+
+}
+
+#williamsSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #003555 11px, #64C4FF 14px );
+}
+
+#alpine{
+  color:  #FF87BC ;
+  text-shadow: #3d001b 1px 1px, #3d001b -1px 1px, #3d001b -1px -1px, #3d001b 1px -1px;
+
+}
+
+#alpineSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #3d001b 11px, #FF87BC 14px );
+}
+
+#racing_bulls{
+  color:  #6692FF ;
+  text-shadow: #000d2d 1px 1px, #000d2d -1px 1px, #000d2d -1px -1px, #000d2d 1px -1px;
+
+}
+
+#rbSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #000d2d 11px, #6692FF 14px );
+}
+
+#stake{
+  color:  #52E252 ;
+  text-shadow: #003600 1px 1px, #003600 -1px 1px, #003600 -1px -1px, #003600 1px -1px;
+
+}
+
+#stakeSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #003600 11px, #52E252 14px );
+}
+
+#hass{
+  color:  #B6BABD ;
+  text-shadow: #313232 1px 1px, #313232 -1px 1px, #313232 -1px -1px, #313232 1px -1px;
+
+}
+
+#hassSeparate{
+  background-image: repeating-linear-gradient(135deg, transparent, transparent 11px, #313232 11px, #B6BABD 14px );
+}
+
+.separate{
+  height: 10px;
+  width: 100%;
+  background-size: auto auto;
+  background-color: rgba(77, 77, 77, 0.749);   
+  min-width: 275px;
+
+}
+
+
+/* Media query pour les écrans de petite taille (par exemple, smartphones) */
+@media screen and (max-width: 1297px) {
+
+  #boxFlexEquipe{
+    flex-direction: column;
+    justify-content: initial;
+
+  }
+}
+
+@media screen and (max-width: 800px) {
+
+  .content{
+    width: 100%;
+    max-width: initial; /* Réinitialiser max-width */
+    min-width: initial; /* Réinitialiser min-width */
+  
+  }
+}
+
+@media screen and (max-width: 600px) {
+
+  .content{
+    padding-left: 0%;
+    padding-right: 0%;
+
+  }
+
+
+  
+  #tableCalendar2024 th{
+    padding: 3px;
+  }
+  
+  #tableCalendar2024 td{
+    padding: 5px;
+  }
+
+}
+
+
+@media screen and (max-width: 500px) {
+
+  h2{
+    text-align: left;  
+  }
+
+
+  #tableCalendar2024 th{
+    padding: 1.5px;
+  }
+  
+  #tableCalendar2024 td{
+    padding: 2.5px;
+  }
+
+}
+
+@media screen and (max-width: 430px) {
+
+  h2{
+    text-align: left;  
+  }
+
+
+  #tableCalendar2024 th{
+    padding: 1.5px;
+  }
+  
+  #tableCalendar2024 td{
+    padding: 2.5px;
+  }
+
+  .boxEquipe{
+    width: 100%;
+  }
+
+}
+
+
